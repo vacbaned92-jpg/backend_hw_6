@@ -1,0 +1,24 @@
+{
+  "name": "backend_hw_6",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start:crud": "node src/tasks/fastify-crud/server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vacbaned92-jpg/backend_hw_6.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/vacbaned92-jpg/backend_hw_6/issues"
+  },
+  "homepage": "https://github.com/vacbaned92-jpg/backend_hw_6#readme",
+  "dependencies": {
+    "fastify": "^5.8.5"
+  }
+}
